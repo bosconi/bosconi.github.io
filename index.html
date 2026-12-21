@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bosconi</title>
+<link rel="icon" href="agent-icons/release-agent.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f9fc;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #cbd5e1;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.6 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 64px 24px 96px; }
+  .box {
+    position: relative;
+    background: var(--card);
+    border: 2px solid var(--ink);
+    border-radius: 2px;
+    box-shadow: 6px 6px 0 var(--ink);
+    padding: 28px;
+    margin-bottom: 48px;
+  }
+  .tab {
+    position: absolute;
+    top: -13px;
+    left: 20px;
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+  }
+  h1 { margin: 0 0 4px; font-size: 32px; font-weight: 800; letter-spacing: -.02em; }
+  p { margin: 0; color: var(--muted); }
+  a { color: var(--ink); text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+  a:hover { background: var(--ink); color: var(--bg); text-decoration: none; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .agent {
+    border: 2px dotted var(--line);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .agent:hover { border-style: solid; border-color: var(--ink); }
+  .agent img { width: 88px; height: 88px; display: block; }
+  .name { font-weight: 600; }
+  .links { display: flex; gap: 14px; font-size: 12px; }
+  footer { font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <section class="box">
+    <span class="tab">bosconi.github.io</span>
+    <h1>bosconi</h1>
+    <p>Jon Currey. Source at <a href="https://github.com/bosconi/bosconi.github.io">github.com/bosconi/bosconi.github.io</a>.</p>
+  </section>
+
+  <section class="box">
+    <span class="tab">agent icons</span>
+    <p>Slack avatars for the mz-agents agents. PNGs are 2000 x 2000; the SVGs are the source.</p>
+    <div class="grid" id="agents"></div>
+  </section>
+
+</main>
+<script>
+  const agents = ["admin-agent", "dependency-agent", "incident-agent", "monitoring-agent",
+                  "release-agent", "review-agent", "test-agent"];
+  const grid = document.getElementById("agents");
+  for (const name of agents) {
+    const base = "agent-icons/" + name;
+    const card = document.createElement("div");
+    card.className = "agent";
+    card.innerHTML =
+      '<img src="' + base + '.svg" alt="' + name + ' icon">' +
+      '<span class="name">' + name + '</span>' +
+      '<span class="links"><a href="' + base + '.png">png</a><a href="' + base + '.svg">svg</a></span>';
+    grid.appendChild(card);
+  }
+</script>
+</body>
+</html>

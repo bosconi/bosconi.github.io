@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+  <title>Release agent</title>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#58A5FF"/>
+      <stop offset="1" stop-color="#2359C5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#shell)"/>
+  <rect x="8" y="8" width="112" height="112" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity=".24"/>
+  <path d="M64 27v12" stroke="#B9DBFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="24" r="5" fill="#B9DBFF"/>
+  <rect x="15" y="54" width="98" height="24" rx="8" fill="#B9DBFF"/>
+  <rect x="22" y="35" width="84" height="63" rx="19" fill="#1D294B"/>
+  <path d="M53 108h22" stroke="#B9DBFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <g transform="rotate(38 64 66)">
+    <path d="M56 63q-9 6-9 15l11-4m14-11q9 6 9 15l-11-4" fill="#8BBFFF"/>
+    <path d="M64 42c-9 6-13 17-11 28l4 7h14l4-7c2-11-2-22-11-28z" fill="#F1F8FF"/>
+    <circle cx="64" cy="60" r="4.5" fill="#2359C5"/>
+    <path d="M64 82v6" stroke="#B9DBFF" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

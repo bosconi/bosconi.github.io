@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+  <title>Test agent</title>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F278BD"/>
+      <stop offset="1" stop-color="#A43580"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#shell)"/>
+  <rect x="8" y="8" width="112" height="112" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity=".24"/>
+  <path d="M64 27v12" stroke="#FFBEE2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="24" r="5" fill="#FFBEE2"/>
+  <rect x="15" y="54" width="98" height="24" rx="8" fill="#FFBEE2"/>
+  <rect x="22" y="35" width="84" height="63" rx="19" fill="#42213C"/>
+  <path d="M53 108h22" stroke="#FFBEE2" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <path d="M53 71h22l6 10q2 4-3 4H50q-5 0-3-4z" fill="#FFABD8"/>
+  <path d="M56 48h16m-13 0v14L47 81q-2 4 3 4h28q5 0 3-4L69 62V48" fill="none" stroke="#FFF0FA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="66" r="2.5" fill="#FFABD8"/>
+</svg>
