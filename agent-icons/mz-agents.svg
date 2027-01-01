@@ -1,21 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
-  <title>mz-agents concierge</title>
-  <defs>
-    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#9C76FF"/>
-      <stop offset="1" stop-color="#5A2DDB"/>
-    </linearGradient>
-  </defs>
-  <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#shell)"/>
-  <rect x="8" y="8" width="112" height="112" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity=".24"/>
-  <path d="M64 27v12" stroke="#D9CCFF" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="64" cy="24" r="5" fill="#D9CCFF"/>
-  <rect x="15" y="54" width="98" height="24" rx="8" fill="#D9CCFF"/>
-  <rect x="22" y="35" width="84" height="63" rx="19" fill="#1D1240"/>
-  <path d="M53 108h22" stroke="#D9CCFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-  <path d="M42 80a22 22 0 0 1 44 0z" fill="#F4F7FC"/>
-  <rect x="36" y="80" width="56" height="7" rx="3.5" fill="#D9CCFF"/>
-  <rect x="60" y="51" width="8" height="7" rx="2" fill="#F4F7FC"/>
-  <path d="M36 52q5-6 10 0M82 52q5-6 10 0" fill="none" stroke="#F4F7FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M55 68h18q-2 9-9 9t-9-9z" fill="#1D1240"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">mz-agents - Materialize M with agent sparkle</title>
+<defs><linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9C76FF"/><stop offset="1" stop-color="#5A2DDB"/></linearGradient></defs>
+<svg x="12" y="20" width="104" height="87" viewBox="0 0 67 56" fill="none"><g fill="#7144E6" clip-path="url(#a)"><path d="M67.558-.392v8.203l-.013 48.566H54.37V4.384L58.499.18a1.78 1.78 0 0 1 1.373-.571z" opacity=".7"/><path fill-rule="evenodd" d="M47.406 37.9c-.93-1.192-1.857-2.38-2.767-3.29a1006 1006 0 0 1-5.026-5.056q-1.25-1.263-2.5-2.524v-5.843l.002-.013a1.78 1.78 0 0 1 .404-1.182L50.292 7.755v31.928l.003.392c.005.453.012 1.138-.003 1.24-.954-.936-1.921-2.177-2.886-3.415" clip-rule="evenodd" opacity=".7"/><path d="M-.055 14.768V33.2L23.2 56.377h18.495zM-.055 56.377h17.094L-.055 39.344zM47.93 56.377h18.314L11.012.18a1.78 1.78 0 0 0-1.373-.57H-.037v8.194z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h67v56H0z"/></clipPath></defs></svg>
+<path d="M94 15 C96 26 99 29 110 31 C99 33 96 36 94 47 C92 36 89 33 78 31 C89 29 92 26 94 15Z" fill="#FFF0B3" stroke="#7144E6" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill"/>
+<path d="M72 19 L74 24 L79 26 L74 28 L72 33 L70 28 L65 26 L70 24Z" fill="#E6DCFF" stroke="#7144E6" stroke-width="2" stroke-linejoin="round" paint-order="stroke fill"/>
 </svg>
